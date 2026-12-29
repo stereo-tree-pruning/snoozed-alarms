@@ -1,0 +1,28 @@
+{\tabstyle
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+\rowcolor{tabhead}& & \multicolumn{3}{c}{miss rate} & \multicolumn{2}{c}{alarms} & \multicolumn{3}{c@{}}{additional alarms (\%)}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(l){8-10}
+\rowcolor{tabhead}cohort & rule & mean & s.d. & seeds & mean & s.d. & mean & s.d. & seeds\\
+\midrule
+sepsis, hospital A & CRC on the snoozed loss & .098 & .023 & .093--.102 & 1.72 & 0.10 & -- & -- & --\\
+\rowcolor{tabzebra} & calibrate, then snooze & .106 & .024 & .105--.107 & 1.66 & 0.09 & $-$3.8 & 2.4 & $-$5.3 to $-$2.4\\
+\rowcolor{tabours} & envelope certificate & .094 & .023 & .088--.099 & 1.76 & 0.11 & 2.1 & 2.3 & 0.2 to 5.6\\
+\rowcolor{tabzebra} & shortened window & .081 & .020 & .075--.090 & 1.89 & 0.11 & 9.8 & 3.9 & 6.1 to 16.6\\
+\midrule
+sepsis, hospital B & CRC on the snoozed loss & .089 & .035 & .065--.098 & 1.86 & 0.28 & -- & -- & --\\
+\rowcolor{tabzebra} & calibrate, then snooze & .095 & .035 & .072--.105 & 1.79 & 0.27 & $-$3.9 & 5.2 & $-$5.0 to $-$2.5\\
+\rowcolor{tabours} & envelope certificate & .087 & .035 & .065--.096 & 1.89 & 0.28 & 1.3 & 2.0 & 0.0 to 2.8\\
+\rowcolor{tabzebra} & shortened window & .081 & .033 & .065--.091 & 1.94 & 0.28 & 4.9 & 4.2 & 0.0 to 8.5\\
+\midrule
+hypotension, surgery & CRC on the snoozed loss & .097 & .028 & .092--.103 & 1.74 & 0.12 & -- & -- & --\\
+\rowcolor{tabzebra} & calibrate, then snooze & .107 & .032 & .100--.113 & 1.68 & 0.12 & $-$3.2 & 2.5 & $-$4.4 to $-$2.2\\
+\rowcolor{tabours} & envelope certificate & .094 & .028 & .090--.097 & 1.76 & 0.12 & 1.6 & 2.1 & 0.5 to 3.3\\
+\rowcolor{tabzebra} & shortened window & .076 & .023 & .070--.082 & 1.92 & 0.14 & 10.5 & 5.1 & 9.1 to 12.6\\
+\midrule
+hypotension, ICU & CRC on the snoozed loss & .086 & .052 & .079--.092 & 0.35 & 0.08 & -- & -- & --\\
+\rowcolor{tabzebra} & calibrate, then snooze & .090 & .052 & .080--.099 & 0.34 & 0.07 & $-$3.4 & 5.1 & $-$7.6 to $-$0.1\\
+\rowcolor{tabours} & envelope certificate & .084 & .051 & .079--.089 & 0.35 & 0.08 & 0.4 & 1.2 & 0.0 to 1.3\\
+\rowcolor{tabzebra} & shortened window & .074 & .047 & .067--.078 & 0.37 & 0.08 & 6.8 & 9.4 & 1.3 to 10.2\\
+\bottomrule
+\end{tabular}}%

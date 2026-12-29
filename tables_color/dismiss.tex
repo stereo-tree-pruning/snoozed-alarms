@@ -1,0 +1,28 @@
+{\tabstyle
+\begin{tabular}{llrrrrr}
+\toprule
+\rowcolor{tabhead}& & \multicolumn{4}{c}{missed, by how silences end} & alarms\\
+\cmidrule(lr){3-6}
+\rowcolor{tabhead}Cohort & Threshold from & at $k$ & higher score & random & worst & at $k$\\
+\midrule
+Sepsis, hospital A & snoozed loss & \best{0.097} & \best{0.095} & \best{0.093} & 0.108 & 1.73\\
+\rowcolor{tabours}& envelope & \best{0.093} & \best{0.092} & \best{0.089} & 0.104 & 1.76\\
+& envelope of the worst policy & \best{0.084} & \best{0.082} & \best{0.079} & \best{0.095} & 1.86\\
+\rowcolor{tabzebra}& shortened window & \best{0.081} & \best{0.078} & \best{0.075} & \best{0.091} & 1.89\\
+\midrule
+Sepsis, hospital B & snoozed loss & \best{0.089} & \best{0.089} & \best{0.086} & \best{0.091} & 1.87\\
+\rowcolor{tabours}& envelope & \best{0.087} & \best{0.086} & \best{0.083} & \best{0.089} & 1.89\\
+& envelope of the worst policy & \best{0.085} & \best{0.085} & \best{0.081} & \best{0.087} & 1.91\\
+\rowcolor{tabzebra}& shortened window & \best{0.081} & \best{0.081} & \best{0.078} & \best{0.083} & 1.95\\
+\midrule
+Hypotension, surgery & snoozed loss & \best{0.098} & \best{0.096} & \best{0.094} & 0.107 & 1.76\\
+\rowcolor{tabours}& envelope & \best{0.095} & \best{0.093} & \best{0.092} & 0.104 & 1.78\\
+& envelope of the worst policy & \best{0.088} & \best{0.086} & \best{0.085} & \best{0.097} & 1.83\\
+\rowcolor{tabzebra}& shortened window & \best{0.076} & \best{0.075} & \best{0.075} & \best{0.086} & 1.94\\
+\midrule
+Hypotension, ICU & snoozed loss & \best{0.088} & \best{0.091} & \best{0.087} & \best{0.092} & 0.35\\
+\rowcolor{tabours}& envelope & \best{0.087} & \best{0.090} & \best{0.086} & \best{0.091} & 0.35\\
+& envelope of the worst policy & \best{0.081} & \best{0.084} & \best{0.080} & \best{0.085} & 0.36\\
+\rowcolor{tabzebra}& shortened window & \best{0.076} & \best{0.079} & \best{0.076} & \best{0.081} & 0.37\\
+\bottomrule
+\end{tabular}}%

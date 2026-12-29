@@ -1,0 +1,13 @@
+{\tabstyle
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+\rowcolor{tabhead}Thresholds & \multicolumn{3}{c}{10} & \multicolumn{3}{c}{100} & \multicolumn{3}{c}{400}\\
+\rowcolor{tabhead}History (steps, $k=6$) & \multicolumn{3}{c}{29} & \multicolumn{3}{c}{344} & \multicolumn{3}{c}{1,394}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(lr){8-10}
+\rowcolor{tabhead}Calibration events $n$ & 50 & 100 & 200 & 50 & 100 & 200 & 50 & 100 & 200\\
+\midrule
+CRC on the snoozed loss & 0.113 & 0.108 & 0.105 & 0.177 & 0.150 & 0.136 & 0.211 & 0.176 & 0.150\\
+\rowcolor{tabzebra}CRC-C (bootstrap stability) & \best{0.083} & \best{0.085} & \best{0.086} & 0.120 & 0.115 & 0.107 & 0.135 & 0.125 & 0.117\\
+\rowcolor{tabours}CRC on the envelope (ours) & \best{0.042} & \best{0.045} & \best{0.046} & \best{0.042} & \best{0.045} & \best{0.044} & \best{0.042} & \best{0.044} & \best{0.048}\\
+\bottomrule
+\end{tabular}}%

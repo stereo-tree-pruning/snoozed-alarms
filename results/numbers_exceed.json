@@ -1,0 +1,166 @@
+{
+ "settings|stateless_then_snooze": {
+  "settings": 125,
+  "above": 79,
+  "max_ratio": 1.255,
+  "mean_ratio": 1.021,
+  "worst": {
+   "cohort": "A",
+   "model": "news",
+   "H": 12.0,
+   "h": 3.0,
+   "k": 6.0,
+   "alpha": 0.05
+  }
+ },
+ "settings|naive_crc": {
+  "settings": 125,
+  "above": 0,
+  "max_ratio": 0.996,
+  "mean_ratio": 0.945,
+  "worst": {
+   "cohort": "V",
+   "model": "lr",
+   "H": 15.0,
+   "h": 2.0,
+   "k": 10.0,
+   "alpha": 0.3
+  }
+ },
+ "settings|crc_c_stability": {
+  "settings": 113,
+  "above": 0,
+  "max_ratio": 0.991,
+  "mean_ratio": 0.939,
+  "worst": {
+   "cohort": "V",
+   "model": "lr",
+   "H": 15.0,
+   "h": 2.0,
+   "k": 10.0,
+   "alpha": 0.3
+  }
+ },
+ "settings|envelope_crc": {
+  "settings": 125,
+  "above": 0,
+  "max_ratio": 0.977,
+  "mean_ratio": 0.919,
+  "worst": {
+   "cohort": "A",
+   "model": "gru",
+   "H": 12.0,
+   "h": 3.0,
+   "k": 6.0,
+   "alpha": 0.3
+  }
+ },
+ "settings|window_crc": {
+  "settings": 125,
+  "above": 0,
+  "max_ratio": 0.937,
+  "mean_ratio": 0.815,
+  "worst": {
+   "cohort": "B",
+   "model": "gru",
+   "H": 12.0,
+   "h": 3.0,
+   "k": 6.0,
+   "alpha": 0.3
+  }
+ },
+ "settings|ltt_bonferroni": {
+  "settings": 117,
+  "above": 0,
+  "max_ratio": 0.71,
+  "mean_ratio": 0.421,
+  "worst": {
+   "cohort": "A",
+   "model": "transformer",
+   "H": 12.0,
+   "h": 3.0,
+   "k": 6.0,
+   "alpha": 0.3
+  }
+ },
+ "few_events|naive_crc": {
+  "settings": 34,
+  "above": 2,
+  "max_ratio": 1.012,
+  "mean_ratio": 0.937,
+  "worst": {
+   "cohort": "A",
+   "model": "gbm",
+   "alpha": 0.05,
+   "n": 40.0
+  }
+ },
+ "few_events|envelope_crc": {
+  "settings": 34,
+  "above": 0,
+  "max_ratio": 0.97,
+  "mean_ratio": 0.904,
+  "worst": {
+   "cohort": "B",
+   "model": "gbm",
+   "alpha": 0.2,
+   "n": 240.0
+  }
+ },
+ "few_events|window_crc": {
+  "settings": 34,
+  "above": 0,
+  "max_ratio": 0.928,
+  "mean_ratio": 0.822,
+  "worst": {
+   "cohort": "B",
+   "model": "gbm",
+   "alpha": 0.2,
+   "n": 240.0
+  }
+ },
+ "few_events|ltt_bonferroni": {
+  "settings": 16,
+  "above": 0,
+  "max_ratio": 0.577,
+  "mean_ratio": 0.289,
+  "worst": {
+   "cohort": "A",
+   "model": "gbm",
+   "alpha": 0.2,
+   "n": 240.0
+  }
+ },
+ "union|stateless_then_snooze": {
+  "settings": 175,
+  "above": 114,
+  "above_with_other_value": 115,
+  "max_ratio": 1.624,
+  "overlap": 31,
+  "max_difference": 0.0026,
+  "worst": {
+   "cohort": "A",
+   "model": "news",
+   "H": "12",
+   "h": "3",
+   "k": "9",
+   "alpha": "0.05"
+  }
+ },
+ "union|naive_crc": {
+  "settings": 175,
+  "above": 0,
+  "above_with_other_value": 0,
+  "max_ratio": 0.996,
+  "overlap": 31,
+  "max_difference": 0.0021,
+  "worst": {
+   "cohort": "V",
+   "model": "lr",
+   "H": "15",
+   "h": "2",
+   "k": "10",
+   "alpha": "0.3"
+  }
+ }
+}

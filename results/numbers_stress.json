@@ -1,0 +1,42 @@
+{
+ "0.0": {
+  "naive_max": 0.9968769202888229,
+  "naive_above": 0,
+  "env_max": 0.9666860676578323,
+  "env_above": 0,
+  "settings": 27,
+  "extra_alarms": 1.7768181664566762
+ },
+ "0.25": {
+  "naive_max": 0.9943319636726546,
+  "naive_above": 0,
+  "env_max": 0.9593583527257057,
+  "env_above": 0,
+  "settings": 27,
+  "extra_alarms": 2.5849767682294393
+ },
+ "0.5": {
+  "naive_max": 1.006264326728415,
+  "naive_above": 1,
+  "env_max": 0.9458097974574444,
+  "env_above": 0,
+  "settings": 27,
+  "extra_alarms": 3.3936538181980587
+ },
+ "1.0": {
+  "naive_max": 1.0212162495569073,
+  "naive_above": 2,
+  "env_max": 0.923957089228592,
+  "env_above": 0,
+  "settings": 27,
+  "extra_alarms": 4.972796562751721
+ },
+ "2.0": {
+  "naive_max": 1.0155613863300312,
+  "naive_above": 3,
+  "env_max": 0.9078630197727119,
+  "env_above": 0,
+  "settings": 27,
+  "extra_alarms": 4.818682341104041
+ }
+}

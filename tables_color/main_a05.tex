@@ -1,0 +1,21 @@
+{\tabstyle
+\begin{tabular}{llrrrrrrrrrrrr}
+\toprule
+\rowcolor{tabhead}&  & \multicolumn{3}{c}{Sepsis, hospital A} & \multicolumn{3}{c}{Sepsis, hospital B} & \multicolumn{3}{c}{Hypotension, surgery} & \multicolumn{3}{c}{Hypotension, ICU}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}\cmidrule(lr){12-14}
+\rowcolor{tabhead}Rule & Guarantee & miss & alarms & $\Delta$\% & miss & alarms & $\Delta$\% & miss & alarms & $\Delta$\% & miss & alarms & $\Delta$\%\\
+\midrule
+Calibrate, then snooze & none & 0.056 & 2.21 & $-$6.2 & 0.041 & 2.46 & $-$3.0 & 0.053 & 2.25 & $-$4.6 & 0.038 & 0.56 & $-$3.3\\
+\rowcolor{tabzebra}CRC on the snoozed loss & none & 0.047 & 2.36 & +0.0 & 0.037 & 2.53 & +0.0 & 0.048 & 2.36 & +0.0 & 0.035 & 0.58 & +0.0\\
+CRC-C (bootstrap stability) & estimated & 0.047 & 2.36 & +0.0 & 0.037 & 2.53 & +0.1 & 0.047 & 2.38 & +0.9 & 0.035 & 0.58 & +0.0\\
+\midrule
+\rowcolor{tabzebra}Grid-corrected CRC & mean & -- & -- & -- & -- & -- & -- & -- & -- & -- & -- & -- & --\\
+LTT, converted to the mean & mean & 0.018 & 2.83 & +20.1 & 0.009 & 3.11 & +26.5 & 0.013 & 3.46 & +46.8 & -- & -- & --\\
+\rowcolor{tabzebra}Fixed rounds & mean & 0.081$^{13\%}$ & 2.82 & +19.8 & 0.066$^{49\%}$ & 2.86 & +16.9 & -- & -- & -- & -- & -- & --\\
+Timer, no scores & mean & 0.039 & 2.42 & +2.8 & 0.035 & \best{2.43} & \best{+0.4} & 0.035 & 24.97 & +958.5 & 0.033 & 4.19 & +613.5\\
+\rowcolor{tabours}CRC on the envelope (ours) & mean & 0.046 & \best{2.38} & \best{+1.0} & 0.036 & 2.55 & +1.0 & 0.046 & \best{2.40} & \best{+1.6} & 0.034 & \best{0.59} & \best{+2.2}\\
+\midrule
+LTT, Bonferroni & PAC & 0.014 & 2.92 & +23.8 & 0.004 & 3.32 & +36.2 & 0.009 & 3.85 & +63.3 & -- & -- & --\\
+\rowcolor{tabzebra}LTT, fixed sequence & PAC & 0.034 & \best{2.55} & \best{+8.0} & 0.023 & \best{2.77} & \best{+10.9} & 0.032 & \best{2.76} & \best{+16.7} & 0.016 & 0.83 & +45.1\\
+\bottomrule
+\end{tabular}}%

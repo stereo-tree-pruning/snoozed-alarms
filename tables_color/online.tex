@@ -1,0 +1,12 @@
+{\tabstyle
+\begin{tabular}{lrrrrrrr}
+\toprule
+\rowcolor{tabhead}& & \multicolumn{2}{c}{fixed} & \multicolumn{2}{c}{last 100} & \multicolumn{2}{c}{online}\\
+\rowcolor{tabhead}stream & events & miss & alarms & miss & alarms & miss & alarms\\
+\midrule
+hospital A $\to$ B & 919 & 0.232 & 1.16 & \best{0.102} & 2.06 & \best{0.107} & 2.02\\
+\rowcolor{tabzebra}hospital B $\to$ A & 1,587 & 0.040 & 2.90 & \best{0.094} & 2.33 & \best{0.098} & 2.29\\
+medical $\to$ surgical & 82 & 0.343 & 0.62 & 0.199 & 1.26 & 0.205 & 1.23\\
+\rowcolor{tabzebra}surgical $\to$ medical & 200 & 0.010 & 3.09 & 0.064 & 2.32 & 0.054 & 2.41\\
+\bottomrule
+\end{tabular}}%

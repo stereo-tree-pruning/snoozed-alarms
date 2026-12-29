@@ -1,0 +1,14 @@
+\begin{tabular}{@{}llrrrrrrrrrr@{}}
+\toprule
+cohort & model & $k$ & \multicolumn{2}{c}{largest excess} & CRC & after & $k$ & \multicolumn{2}{c}{largest excess} & CRC & after\\\midrule
+sepsis, hospital A & gradient boosting & 6 & 0.013 & 0.028 & 0.098 & 0.106 & 9 & 0.026 & 0.053 & 0.098 & 0.114\\
+ & early-warning score & 6 & 0.027 & 0.070 & 0.097 & 0.116 & 9 & 0.080 & 0.213 & 0.098 & 0.157\\
+ & text model & 6 & 0.027 & 0.052 & 0.098 & 0.117 & 9 & 0.053 & 0.112 & 0.098 & 0.136\\[2pt]
+sepsis, hospital B & gradient boosting & 6 & 0.008 & 0.014 & 0.089 & 0.095 & 9 & 0.015 & 0.037 & 0.089 & 0.100\\
+ & early-warning score & 6 & 0.023 & 0.047 & 0.098 & 0.113 & 9 & 0.049 & 0.139 & 0.099 & 0.129\\
+ & text model & 6 & 0.023 & 0.046 & 0.095 & 0.114 & 9 & 0.049 & 0.109 & 0.096 & 0.126\\[2pt]
+hypotension, surgery & gradient boosting & 10 & 0.013 & 0.033 & 0.097 & 0.107 & 13 & 0.022 & 0.065 & 0.097 & 0.113\\
+ & pressure rule & 10 & 0.017 & 0.032 & 0.099 & 0.112 & 13 & 0.031 & 0.060 & 0.099 & 0.118\\[2pt]
+hypotension, ICU & gradient boosting & 6 & 0.005 & 0.017 & 0.086 & 0.090 & 11 & 0.018 & 0.043 & 0.084 & 0.102\\
+\bottomrule
+\end{tabular}

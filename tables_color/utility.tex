@@ -1,0 +1,22 @@
+{\tabstyle
+\begin{tabular}{@{}lrrrrrrrrrr@{}}
+\toprule
+\rowcolor{tabhead}& & & non-mon. & \multicolumn{4}{c}{mean loss} & alarms & \multicolumn{2}{c@{}}{additional alarms (\%)}\\
+\cmidrule(lr){5-8}\cmidrule(l){10-11}
+\rowcolor{tabhead}cohort & $k$ & $\alpha$ & (\%) & CRC & after & envelope & testing & CRC & envelope & testing\\
+\midrule
+sepsis, hospital A & 3 & .3 & 92 & .296 & .378 & .246 & .251 & 1.83 & 26.7 & \best{23.6}\\
+\rowcolor{tabzebra} &  & .4 & 92 & .396 & .465 & .344 & .347 & 1.14 & 30.3 & \best{28.6}\\
+ &  & .5 & 92 & .497 & .558 & .445 & .445 & 0.71 & \best{27.9} & 28.2\\
+\rowcolor{tabzebra} & 6 & .3 & 92 & .299 & .445 & .267 & .252$^{99.5}$ & 1.87 & \best{34.0} & 53.6\\
+ &  & .4 & 92 & .397 & .523 & .316 & .347 & 1.04 & 59.8 & \best{30.9}\\
+\rowcolor{tabzebra} &  & .5 & 92 & .497 & .603 & .393 & .444 & 0.62 & 71.7 & \best{33.1}\\
+\midrule
+sepsis, hospital B & 3 & .3 & 87 & .297 & .369 & .238 & .234 & 1.52 & \best{43.9} & 47.5\\
+\rowcolor{tabzebra} &  & .4 & 87 & .396 & .457 & .336 & .328 & 0.86 & \best{35.5} & 43.4\\
+ &  & .5 & 87 & .494 & .547 & .441 & .425 & 0.54 & \best{28.8} & 39.5\\
+\rowcolor{tabzebra} & 6 & .3 & 89 & .297 & .437 & .252 & .256$^{17}$ & 1.73 & \best{81.4} & 105.3\\
+ &  & .4 & 89 & .397 & .512 & .297 & .326 & 0.82 & 109.4 & \best{63.8}\\
+\rowcolor{tabzebra} &  & .5 & 89 & .496 & .594 & .379 & .424 & 0.45 & 100.7 & \best{52.2}\\
+\bottomrule
+\end{tabular}}%
